@@ -35,8 +35,6 @@
 - Extensively worked with [Next.js](https://nextjs.org/) framework
 - Worked with CSS libraries including [styled-components](https://styled-components.com/) and [Tailwind](https://tailwindcss.com/)
 
-| ------------- | ------------- |
-
 [![Stats](https://github-stats-extended.vercel.app/api?username=Arrivas&theme=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
 [//]: <> (<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=arrivas&theme=onedark" alt="arrivas" /></a></p>)
