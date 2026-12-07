@@ -35,10 +35,9 @@
 - Extensively worked with [Next.js](https://nextjs.org/) framework
 - Worked with CSS libraries including [styled-components](https://styled-components.com/) and [Tailwind](https://tailwindcss.com/)
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=Arrivas&theme=github_dark&hide=contribs,issues&show_icons=true&hide_border=true" alt="Kevin's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arrivas&theme=github_dark&layout=compact&hide_border=true" /></a> |
 | ------------- | ------------- |
 
-[![Dave's GitHub stats](https://github-stats-extended.vercel.app/api?username=Arrivas&theme=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Stats](https://github-stats-extended.vercel.app/api?username=Arrivas&theme=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
 [//]: <> (<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=arrivas&theme=onedark" alt="arrivas" /></a></p>)
 
