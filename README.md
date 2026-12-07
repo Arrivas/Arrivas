@@ -38,7 +38,7 @@
 | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=Arrivas&theme=github_dark&hide=contribs,issues&show_icons=true&hide_border=true" alt="Kevin's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arrivas&theme=github_dark&layout=compact&hide_border=true" /></a> |
 | ------------- | ------------- |
 
-![𝚐𝚒𝚝𝚑𝚞𝚋 𝚐𝚛𝚊𝚙𝚑](https://github-readme-activity-graph.vercel.app/graph?username=Arrivas&theme=react-dark&hide_border=true&area=true)
+[![Dave's GitHub stats](https://github-stats-extended.vercel.app/api?username=Arrivas)](https://github.com/stats-organization/github-stats-extended)
 
 [//]: <> (<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=arrivas&theme=onedark" alt="arrivas" /></a></p>)
 
